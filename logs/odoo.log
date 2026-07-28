@@ -1,0 +1,16 @@
+2026-07-27 07:53:42,749 1 WARNING ? odoo.tools.config: option addons_path, invalid addons directory '/mnt/custom-addons', skipped 
+2026-07-27 07:53:42,749 1 WARNING ? odoo.tools.config: option addons_path, invalid addons directory '/mnt/custom-addons', skipped 
+2026-07-27 07:53:42,750 1 WARNING ? odoo.tools.config: missing --http-interface/http_interface, using 0.0.0.0 by default, will change to 127.0.0.1 in 20.0 
+2026-07-27 07:53:42,750 1 INFO ? odoo: Odoo version 19.0-20260723 
+2026-07-27 07:53:42,750 1 INFO ? odoo: Using configuration file at /etc/odoo/odoo.conf 
+2026-07-27 07:53:42,750 1 INFO ? odoo: addons paths: _NamespacePath(['/usr/lib/python3/dist-packages/odoo/addons', '/var/lib/odoo/.local/share/Odoo/addons/19.0', '/usr/lib/python3/dist-packages/addons']) 
+2026-07-27 07:53:42,750 1 INFO ? odoo: database: odoo@db:5432 
+2026-07-27 07:53:43,136 1 INFO ? odoo.service.server: HTTP service (werkzeug) running on ef63d2d4ecdf:8069 
+2026-07-27 07:54:14,628 1 INFO ? werkzeug: 127.0.0.1 - - [27/Jul/2026 07:54:14] "GET /web/health HTTP/1.1" 200 - 1 0.019 0.017
+2026-07-27 07:54:47,023 1 INFO ? werkzeug: 127.0.0.1 - - [27/Jul/2026 07:54:47] "GET /web/health HTTP/1.1" 200 - 1 0.001 0.008
+2026-07-27 07:55:19,454 1 INFO ? werkzeug: 127.0.0.1 - - [27/Jul/2026 07:55:19] "GET /web/health HTTP/1.1" 200 - 1 0.001 0.007
+2026-07-27 07:55:51,829 1 INFO ? werkzeug: 127.0.0.1 - - [27/Jul/2026 07:55:51] "GET /web/health HTTP/1.1" 200 - 1 0.002 0.008
+2026-07-27 07:56:24,212 1 INFO ? werkzeug: 127.0.0.1 - - [27/Jul/2026 07:56:24] "GET /web/health HTTP/1.1" 200 - 1 0.001 0.007
+2026-07-27 07:56:38,116 1 INFO ? odoo.service.server: Initiating shutdown 
+2026-07-27 07:56:38,116 1 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-07-27 07:56:38,216 1 INFO ? odoo.sql_db: ConnectionPool(read/write;used=0/count=0/max=64): Closed 2 connections  
